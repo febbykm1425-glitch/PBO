@@ -20,8 +20,8 @@ class Buku {
   }
 }
 
-const buku1 = new Buku("Harry Potter");
-const buku2 = new Buku("Sejarah Dunia");
+const buku1 = new Buku("Lentera Kegelapan");
+const buku2 = new Buku("Andalusia");
 
 buku1.cekStatus();   
 buku1.pinjam();      
