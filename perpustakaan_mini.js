@@ -1,3 +1,7 @@
+//Nama : Febby Khoirul Muslimin
+//NIm : 2024150114
+//Maatkul :Pemrograman Berorientasi Objek (6)
+
 class Buku {
   constructor(judul) {
     this.judul = judul;
